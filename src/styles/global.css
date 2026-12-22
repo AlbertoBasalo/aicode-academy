@@ -34,17 +34,18 @@ main {
 h1 {
   font-family: var(--ab-font-brand);
   font-weight: 400;
-  font-size: clamp(1.75rem, 1.45rem + 1.2vw, 2rem);
+  font-size: clamp(1.9rem, 1.4rem + 1.8vw, 2.75rem);
   line-height: 1.15;
   letter-spacing: 0.01em;
   margin-bottom: 1rem;
 }
 
 h2 {
-  font-family: var(--ab-font-body);
-  font-weight: 600;
-  font-size: clamp(1.25rem, 1.15rem + 0.4vw, 1.5rem);
-  line-height: 1.25;
+  font-family: var(--ab-font-brand);
+  font-weight: 400;
+  font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.75rem);
+  line-height: 1.2;
+  letter-spacing: 0.01em;
   margin-bottom: 0.75rem;
 }
 
@@ -73,16 +74,17 @@ section {
 }
 
 @media (min-width: 768px) {
-  .grid:has(> section:nth-child(3)) > section :is(h2, h3, h4),
-  .grid:has(> article:nth-child(3)) > article :is(h2, h3, h4) {
+
+  .grid:has(> section:nth-child(3))>section :is(h2, h3, h4),
+  .grid:has(> article:nth-child(3))>article :is(h2, h3, h4) {
     font-size: clamp(1rem, 0.95rem + 0.2vw, 1.15rem);
     line-height: 1.35;
     overflow-wrap: anywhere;
   }
 }
 
-article > footer,
-article > header {
+article>footer,
+article>header {
   background-color: transparent;
 }
 
@@ -118,6 +120,38 @@ a:focus-visible,
 button:focus-visible {
   outline: 2px solid var(--ab-primary);
   outline-offset: 2px;
+}
+
+button,
+[role="button"] {
+  font-family: var(--ab-font-brand);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  background: transparent;
+  color: var(--ab-primary);
+  border: 1px solid var(--ab-primary);
+  box-shadow: none;
+}
+
+button:hover,
+[role="button"]:hover,
+button:active,
+[role="button"]:active {
+  background: color-mix(in srgb, var(--ab-primary) 12%, transparent);
+  color: var(--ab-primary);
+  border-color: var(--ab-primary);
+}
+
+@keyframes ab-cursor-blink {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

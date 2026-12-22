@@ -7,7 +7,7 @@
   height: var(--ab-mark-size, 40px);
 }
 
-.ab-mark img {
+.ab-mark svg {
   display: block;
   width: var(--ab-mark-size, 40px);
   height: var(--ab-mark-size, 40px);
@@ -23,6 +23,10 @@ html[data-theme="light"] .ab-mark .ab-mark-dark {
 
 html[data-theme="light"] .ab-mark .ab-mark-light {
   display: block;
+}
+
+.ab-mark-cursor {
+  animation: ab-cursor-blink 1.15s step-end infinite;
 }
 
 .ab-lockup {
@@ -72,7 +76,9 @@ article {
 
 .cta-highlight {
   color: var(--ab-accent);
-  font-weight: 600;
+  font-family: var(--ab-font-brand);
+  font-weight: 400;
+  letter-spacing: 0.01em;
 }
 
 .secondary {
@@ -96,7 +102,7 @@ blockquote {
   border-left: 4px solid var(--ab-primary);
 }
 
-#hero > main {
+#hero>main {
   margin-left: 0;
   padding-left: 0;
   padding-inline: 0;

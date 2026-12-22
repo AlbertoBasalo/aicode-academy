@@ -1,7 +1,7 @@
 ---
 import type { Cta } from "../types/section.types";
 
-const { cta, class: className = "" } = Astro.props as {
+const { cta, class: className = "outline" } = Astro.props as {
   cta: Cta;
   class?: string;
 };
@@ -10,17 +10,15 @@ const hasLink = Boolean(cta.link?.trim());
 const isExternal = Boolean(cta.link?.startsWith("http"));
 ---
 
-{
-  hasLink ? (
-    <a
-      role="button"
-      class={className}
-      href={cta.link}
-      {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-    >
-      {cta.text}
-    </a>
-  ) : (
-    <span class="cta-highlight">{cta.text}</span>
-  )
-}
+{hasLink ? (
+  <a
+    role="button"
+    class={className}
+    href={cta.link}
+    {...(isExternal ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+  >
+    {cta.text}
+  </a>
+) : (
+  <span class="cta-highlight">{cta.text}</span>
+)}

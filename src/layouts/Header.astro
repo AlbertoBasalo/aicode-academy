@@ -24,18 +24,16 @@ const navItems: NavItem[] = [
       </li>
     </ul>
     <ul>
-      {
-        navItems.map((item) => (
-          <li>
-            <a
-              href={item.href}
-              {...(item.external && { target: "_blank", rel: "noopener" })}
-            >
-              {item.text}
-            </a>
-          </li>
-        ))
-      }
+      {navItems.map((item) => (
+        <li>
+          <a
+            href={item.href}
+            {...(item.external && { target: "_blank", rel: "noopener" })}
+          >
+            {item.text}
+          </a>
+        </li>
+      ))}
       <li>
         <button
           type="button"
@@ -112,7 +110,7 @@ const navItems: NavItem[] = [
     padding: 0;
     margin: 0;
     color: var(--ab-text);
-    background: var(--ab-surface);
+    background: transparent;
     border-color: var(--ab-border);
   }
 
