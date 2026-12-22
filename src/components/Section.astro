@@ -28,7 +28,7 @@ const id = section.title
               <span>{card.title?.trim()}</span>
             </h3>
             <p>{card.description}</p>
-            {card.cta && <CtaLink cta={card.cta} />}
+            {card.cta && <CtaLink cta={card.cta} class="outline" />}
           </article>
         ))}
       </main>

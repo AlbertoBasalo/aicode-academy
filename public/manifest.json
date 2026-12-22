@@ -1,21 +1,17 @@
 {
   "name": "AI Code Academy",
-  "short_name": "AI.CODE",
+  "short_name": "A_",
   "description": "Learn to code smarter con la academia de IA en español de Alberto Basalo",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#007700",
-  "theme_color": "#00ff00",
+  "background_color": "#070D19",
+  "theme_color": "#60A5FA",
   "icons": [
     {
-      "src": "./logo_6.png",
-      "sizes": "192x192",
-      "type": "image/png"
-    },
-    {
-      "src": "./logo_6.png",
-      "sizes": "512x512",
-      "type": "image/png"
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
     }
   ]
 }
