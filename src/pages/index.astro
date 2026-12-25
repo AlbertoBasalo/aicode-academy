@@ -35,3 +35,13 @@ import Promo from "../components/Promo.astro";
   <Section section={HOME.aidd} />
   <Promo />
 </Layout>
+
+<style is:global>
+  #hero .cta-highlight {
+    color: var(--ab-text);
+  }
+
+  #hero .blink-cursor {
+    animation: ab-cursor-blink 1s step-end infinite;
+  }
+</style>
