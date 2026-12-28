@@ -11,7 +11,7 @@ interface Props {
       subtitle?: string;
       description: string;
       duration?: string;
-      level?: string;
+      level?: "Básico" | "Intermedio" | "Avanzado";
       instructor?: string;
       tags?: string[];
       featured?: boolean;
@@ -20,11 +20,13 @@ interface Props {
 }
 
 const { curso } = Astro.props;
+const { subtitle, level, category, duration } = curso.data;
+const niveles = { Básico: 1, Intermedio: 2, Avanzado: 3 };
 ---
 
-<article class="">
+<article>
   <header>
-    <h2>
+    <h3>
       <PrimaryComment />
       <a
         href={`/cursos/${curso.data.slug}`}
@@ -32,34 +34,60 @@ const { curso } = Astro.props;
       >
         {curso.data.title}
       </a>
-    </h2>
-    <nav aria-label="curso metadata">
-      <ul>
-        {
-          curso.data.category && (
-            <li>
-              <kbd>{curso.data.category}</kbd>
-            </li>
-          )
-        }
-        {
-          curso.data.level && (
-            <li>
-              <kbd>{curso.data.level}</kbd>
-            </li>
-          )
-        }
-        {
-          curso.data.duration && (
-            <li>
-              <kbd class="outline">{curso.data.duration}</kbd>
-            </li>
-          )
-        }
-      </ul>
-    </nav>
-
-    {curso.data.subtitle && <h4 class="">{curso.data.subtitle}</h4>}
+    </h3>
+    {subtitle && <p class="subtitle">{subtitle}</p>}
+    <ul class="pills" aria-label="Datos del curso">
+      {level && (
+        <li class="level">
+          <svg width="18" height="16" viewBox="0 0 18 16" aria-hidden="true">
+            {[1, 2, 3].map((n) => (
+              <rect x={(n - 1) * 6} y={16 - n * 5} width="4" height={n * 5}
+                rx="1" fill="currentColor" opacity={n <= niveles[level] ? 1 : 0.25} />
+            ))}
+          </svg>
+          {level}
+        </li>
+      )}
+      {category && <li>{category}</li>}
+      {duration && <li>{duration}</li>}
+    </ul>
     <p>{curso.data.description}</p>
   </header>
 </article>
+
+<style>
+  .subtitle {
+    color: var(--ab-text);
+    font-size: 1.15rem;
+    font-weight: 650;
+    line-height: 1.35;
+    margin: 0.5rem 0 0.85rem;
+  }
+
+  .pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0;
+    margin: 0 0 1rem;
+  }
+
+  .pills li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.7rem;
+    border-radius: 2rem;
+    background: color-mix(in srgb, var(--ab-text) 10%, transparent);
+    color: var(--ab-text);
+    font-size: 0.85rem;
+    font-weight: 500;
+    line-height: 1.3;
+  }
+
+  .pills .level {
+    background: var(--ab-accent);
+    color: var(--ab-bg);
+    font-weight: 700;
+  }
+</style>

@@ -36,3 +36,13 @@ const { title, subtitle, cta } = hero;
     )
   }
 </section>
+
+<style>
+  #hero .cta-highlight {
+    color: var(--ab-text);
+  }
+
+  #hero :global(.blink-cursor) {
+    animation: ab-cursor-blink 1s step-end infinite;
+  }
+</style>

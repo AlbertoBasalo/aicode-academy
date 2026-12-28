@@ -8,6 +8,7 @@ level: "Avanzado"
 instructor: "Alberto Basalo"
 tags: ["Agents", "LLMs", "Memory", "Tools", "Loops"]
 featured: false
+group: "avanzado"
 order: 7
 ---
 

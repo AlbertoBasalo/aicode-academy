@@ -1,7 +1,7 @@
 ---
 title: "Programación Inteligente"
-subtitle: "Del Vibe Coding al desarrollo controlado con IA"
-description: "Curso de entrada. Aprende las primitivas básicas (prompts, context, skills, specs y agentes) y pasa de improvisar con IA a trabajar de forma ordenada y con control. Base recomendada antes de las especializaciones."
+subtitle: "Aprende a programar con IA desde cero"
+description: "No necesitas experiencia previa en programación ni en IA. Aprende a explicar una idea a un asistente, entender el código que propone y comprobar que funciona. Tú decides qué cambios aceptar."
 slug: "programacion_inteligente"
 category: "Programación"
 level: "Básico"
@@ -9,6 +9,7 @@ duration: "video 6h - directo 18h"
 instructor: "Alberto Basalo"
 tags: ["Agents", "Skills", "Prompts", "Specs", "Context", "Quality"]
 featured: true
+group: "entrada"
 order: 1
 ---
 
@@ -17,106 +18,68 @@ order: 1
 - [Edición _lite_ con Udemy](https://www.udemy.com/course/programacion-inteligente-desarrollo-profesional-con-ia/?referralCode=C007FD1664EEB37226B8)
 - [Edición **empresarial** con TrainingIT](https://www.trainingit.es/producto/programacion-inteligente-ia/)
 
-## Generación eficiente de código con IA.
+## Tu primer programa con IA
 
-Cualquiera puede usar IA para programar, generando toneladas de código de forma impulsiva (_vibe coding_). Lo difícil es **mantener el control y la calidad**, aumentando la productividad.
+Imagina que quieres crear una lista de tareas. ¿Cómo le explicas al asistente qué debe hacer? ¿Cómo compruebas que al marcar una tarea como terminada las demás siguen pendientes?
 
-Este curso propone un enfoque profesional para trabajar con **IA en todo el ciclo de vida del desarrollo de software**. Se abordan las nuevas _primitivas de programación_: `skills`, `prompts`, `context`, `specs` , `agents` y `MCPs`.
-
-Pasa de improvisar con IA a **programar en lenguaje natural**, donde las especificaciones y las reglas guían el desarrollo de forma consistente siguiendo la metodología **AI-Driven Development**.
-
----
+Partirás de ejemplos sencillos para aprender a **pedir un cambio, entenderlo y probarlo**. Practicarás con un asistente paso a paso, desde la primera conversación hasta la revisión del resultado.
 
 ## Objetivos del curso
 
-Al finalizar el curso, el alumno será capaz de:
-
-- Entender el ecosistema de productos y servicios de IA.
-- Crear bibliotecas de prompts y herramientas reutilizables.
-- Definir instrucciones y habilidades para agentes.
-- Escribir especificaciones detalladas en lenguaje natural.
-- Programar, verificar y documentar con apoyo de IA.
-- **Mantener la calidad, aumentando la productividad.**
+- Explicar qué quieres construir con instrucciones claras (_prompts_).
+- Elegir qué información necesita el asistente para ayudarte.
+- Guardar reglas y habilidades (_skills_) para reutilizarlas.
+- Describir el comportamiento esperado en una especificación breve.
+- Ejecutar el programa, detectar errores y comprobar las correcciones.
 
 ## A quién va dirigido
 
-Este curso está orientado a **desarrolladores profesionales** que:
+Puedes empezar aquí **aunque nunca hayas escrito código ni usado un asistente de IA**. Si ya improvisas con IA (_vibe coding_), aprenderás a trabajar de forma ordenada y a revisar cada propuesta.
 
-- Ya están usando IA de forma informal y quieren ordenar su uso.
-- Necesitan aumentar la productividad sin perder calidad ni control.
-- Quieren una **base metodológica sólida** antes de usar las herramientas.
-
-> Se asume experiencia previa en desarrollo de software.
-> Los ejemplos se escribirán en inglés.
+> Los ejemplos de código estarán en inglés.
 
 ---
 
 ## Temario
 
-> Edición _lite_ con [Udemy](https://www.udemy.com/course/programacion-inteligente-desarrollo-profesional-con-ia/?referralCode=C007FD1664EEB37226B8), los tres primero módulos. 
+> Edición _lite_ con [Udemy](https://www.udemy.com/course/programacion-inteligente-desarrollo-profesional-con-ia/?referralCode=C007FD1664EEB37226B8), los tres primeros módulos. 
 <br/> Edición **completa** con acceso a foro y soporte con [TrainingIT](https://www.trainingit.es/producto/programacion-inteligente-ia/).
 
-### 1. Ecosistema y vibraciones
+### 1. Tu primer programa
 
-```markdown	
-- 1.1. Modelos, agentes, editores y primitivas
-- 1.2. Vibe coding, sin preocuparse por el código	
-- 1.3. AI-DD, metodología para todo el SDLC
-```
+- El editor, el asistente y el código.
+- De una idea en lenguaje natural a un programa que puedes ejecutar.
+- Cómo pedir una explicación y reconocer lo que hace cada parte.
 
-### 2. Instrucciones y habilidades para agentes
+### 2. Instrucciones y contexto
 
-```markdown	  
-- 2.1. Reglas generales en AGENTS.md
-- 2.2. Instrucciones particulares contextuales
-- 2.3. Skills para enseñar a tus agentes
-```
+- Formular una petición concreta.
+- Dar ejemplos y compartir los archivos relevantes.
+- Corregir una respuesta cuando el asistente interpreta mal la petición.
 
-### 3. Bibliotecas y talleres
+### 3. Reglas y habilidades reutilizables
 
-```markdown	  
-- 3.1. Prompt as Code, ficheros en lenguaje formal
-- 3.2. Agentes aumentados con MCPs
-- 3.3. Roles y trabajo en paralelo y en la nube
-```
+- Guardar las instrucciones que mejor funcionan.
+- Definir reglas del proyecto en `AGENTS.md`.
+- Crear una _skill_ sencilla para una tarea repetida.
 
+### 4. De la idea a la especificación
 
-### 4. Flujo de trabajo basado en especificaciones
+- Describir una funcionalidad y sus límites.
+- Escribir ejemplos de lo que debería ocurrir.
+- Dividir el trabajo en cambios pequeños.
 
-```markdown	  
-- 4.1. Análisis de requerimientos y arquitectura del sistema
-- 4.2. SDD, especificaciones funcionales detalladas
-- 4.3. Ramas, planes y tareas de codificación
-```
+### 5. Programar, verificar y documentar
 
-### 5. Programar, verificar, documentar
+- Pedir un cambio y leer las diferencias en el código.
+- Probar el resultado y explicar un fallo al asistente.
+- Verificar la corrección y documentar el cambio.
 
-```markdown	  
-- 5.1. Generar código es la parte fácil
-- 5.2. Verificar que funciona es la parte difícil
-- 5.3. Documentar los cambios es la parte crítica	
-```
+### 6. Trabajar con autonomía
 
-### 6. Calidad, productividad y mantenimiento
-
-```markdown	  
-- 6.1. Aceptación e integración de las especificaciones
-- 6.2. Orquestación en paralelo y en la nube
-- 6.3. Mejora continua: producto, herramientas y primitivas
-```
-
----
-
-## Uso práctico de la IA durante el curso
-
-La IA se utiliza durante todo el curso como **instrumento metodológico**, no como fin en sí mismo.
-
-Se trabajará de forma práctica sobre:
-
-- Definición de **instructions y skills** para contextos reales.
-- Diseño y mantenimiento de **prompts libraries**.
-- Construcción de **specs en lenguaje natural**.
-- Uso controlado de **agentes y MCPs** en todo el SDLC.
+- Preparar una nueva funcionalidad por tu cuenta.
+- Guiar a un agente paso a paso y decidir qué cambios aceptar.
+- Comprobar que lo anterior sigue funcionando y guardar una versión estable.
 
 ## Enfoque tecnológico agnóstico
 
@@ -135,13 +98,9 @@ El curso es **agnóstico en cuanto a tecnologías de IA y frameworks de desarrol
 
 ---
 
-## Relación con la suite formativa inteligente
+## Cómo continuar
 
-- [**Programación Inteligente**](/cursos/programacion_inteligente) → Generación eficiente de código con IA.
-- [**Refactoring Inteligente**](/cursos/refactoring_inteligente) → Modernización de código legacy con IA.
-- [**Arquitectura Inteligente**](/cursos/arquitectura_inteligente) → Diseño y evolución de aplicaciones con IA.
-
-Este curso es la **puerta de entrada natural** al resto del itinerario formativo de ingeniería de software con IA.
+Elige una de las [especializaciones](/cursos/#especializaciones) para profundizar en una disciplina. Cuando ya trabajes con IA en proyectos reales, explora los [cursos avanzados](/cursos/#avanzado) para aprender a crear agentes y coordinar su trabajo.
 
 ### Ediciones disponibles en video:
 - [Edición _lite_ con Udemy](https://www.udemy.com/course/programacion-inteligente-desarrollo-profesional-con-ia/?referralCode=C007FD1664EEB37226B8)

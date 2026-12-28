@@ -8,6 +8,7 @@ level: "Intermedio"
 instructor: "Alberto Basalo"
 tags: ["Agents", "Orchestration", "SDD", "Quality Gates", "SDLC"]
 featured: false
+group: "avanzado"
 order: 5
 ---
 

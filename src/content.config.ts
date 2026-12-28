@@ -54,6 +54,7 @@ const cursosCollection = defineCollection({
     instructor: z.string().optional(),
     tags: z.array(z.string()).optional(),
     featured: z.boolean().optional(),
+    group: z.enum(["entrada", "especializaciones", "avanzado"]).default("especializaciones"),
     order: z.number().optional()
   })
 });
