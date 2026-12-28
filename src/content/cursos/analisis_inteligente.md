@@ -8,7 +8,7 @@ level: "Intermedio"
 instructor: "Alberto Basalo"
 tags: ["BDD", "DDD", "Requirements", "Analysis", "Domain"]
 featured: false
-order: 4
+order: 3
 ---
 
 ## Análisis de Requisitos con IA (BDD y DDD)

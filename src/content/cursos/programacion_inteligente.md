@@ -1,15 +1,15 @@
 ---
 title: "Programación Inteligente"
-subtitle: "Generación eficiente de código con IA."
-description: "Domina las nuevas primitivas de programación con IA para desarrollos más productivos y de calidad; pasando del Vibe Coding al Spec-Driven Development."
+subtitle: "Del Vibe Coding al desarrollo controlado con IA"
+description: "Curso de entrada. Aprende las primitivas básicas (prompts, context, skills, specs y agentes) y pasa de improvisar con IA a trabajar de forma ordenada y con control. Base recomendada antes de las especializaciones."
 slug: "programacion_inteligente"
 category: "Programación"
 level: "Básico"
 duration: "video 6h - directo 18h"
 instructor: "Alberto Basalo"
 tags: ["Agents", "Skills", "Prompts", "Specs", "Context", "Quality"]
-featured: false
-order: 2
+featured: true
+order: 1
 ---
 
 

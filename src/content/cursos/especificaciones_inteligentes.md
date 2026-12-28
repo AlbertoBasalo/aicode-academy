@@ -8,7 +8,7 @@ level: "Intermedio"
 instructor: "Alberto Basalo"
 tags: ["SDD", "Specs", "Agents", "Quality", "Traceability"]
 featured: true
-order: 1
+order: 2
 ---
 
 ## Spec-Driven Development

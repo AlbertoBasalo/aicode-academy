@@ -1,15 +1,15 @@
 ---
 title: "Ingeniería Inteligente"
-subtitle: "Build the system that builds the product: del humano en el bucle a los sistemas autónomos"
+subtitle: "Del human-in-the-loop a sistemas más autónomos"
 slug: "ingenieria_inteligente"
-description: "No construyas el producto: construye el sistema que lo construye. Dirige agentes, grafos y loops autónomos que desarrollan software con la calidad que tú exigías mientras tú te alejas del teclado"
+description: "Curso avanzado de visión global. Recorre el camino desde el control humano cercano hasta flujos más autónomos, integrando las ideas de las especializaciones (especificaciones, quality gates, modernización y agentes) en un modelo de trabajo AI-native."
 category: "Programación"
 level: "Avanzado"
 duration: "video 8h - directo 24h"
 instructor: "Alberto Basalo"
 tags: ["Agents", "Skills", "Specs", "Context", "Harness", "Orchestration", "Loops", "Graphs"]
 featured: true
-order: 1
+order: 8
 ---
 
 ## ¿Y si tu proyecto pudiera avanzar sin ti?

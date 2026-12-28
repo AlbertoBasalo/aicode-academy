@@ -8,7 +8,7 @@ level: "Avanzado"
 instructor: "Alberto Basalo"
 tags: ["Agents", "LLMs", "Memory", "Tools", "Loops"]
 featured: false
-order: 6
+order: 7
 ---
 
 ## Desarrollo de Agentes con LLMs

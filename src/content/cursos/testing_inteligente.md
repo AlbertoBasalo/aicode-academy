@@ -8,7 +8,7 @@ level: "Intermedio"
 instructor: "Alberto Basalo"
 tags: ["Testing", "Playwright", "Agents", "Quality", "Evals"]
 featured: false
-order: 3
+order: 4
 ---
 
 ## Testing de Software Generado por IA

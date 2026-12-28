@@ -8,7 +8,7 @@ level: "Intermedio"
 instructor: "Alberto Basalo"
 tags: ["Legacy", "Refactoring", "Architecture", "Modernization"]
 featured: false
-order: 2
+order: 6
 ---
 
 ## Modernización de Código Heredado con IA
