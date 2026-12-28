@@ -25,3 +25,10 @@ Desarrolladores que quieren construir agentes propios sobre LLMs.
 - Comprensión del bucle de agente y gestión de estado.
 - Capacidad de definir y usar herramientas (function calling).
 - Agentes controlados y con human-in-the-loop.
+
+## Enfoque tecnológico agnóstico
+
+Los conceptos y las técnicas sirven para cualquier lenguaje y stack moderno. El curso es válido para estas herramientas:
+
+- **Editores:** `VSCode`, `Cursor` y `Antigravity`.
+- **Arneses:** `Claude Code`, `Codex` y `Copilot`.

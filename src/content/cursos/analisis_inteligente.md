@@ -76,10 +76,10 @@ Analistas funcionales, business analysts, product owners y desarrolladores que p
 
 ## Enfoque tecnológico agnóstico
 
-Las técnicas sirven con cualquier asistente de IA y cualquier herramienta de gestión de proyectos.
+Los conceptos y las técnicas sirven para cualquier lenguaje y stack moderno. El curso es válido para estas herramientas:
 
-- Las demostraciones se realizarán en un proyecto de ejemplo, con documentos en `Markdown`, `VSCode` y `GitHub Copilot`.
-- Puedes aplicar lo aprendido en las herramientas que ya usa tu equipo.
+- **Editores:** `VSCode`, `Cursor` y `Antigravity`.
+- **Arneses:** `Claude Code`, `Codex` y `Copilot`.
 
 ## Propuesta de valor para la empresa
 

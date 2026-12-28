@@ -76,10 +76,10 @@ Arquitectos, tech leads y equipos responsables de sistemas legados en banca, adm
 
 ## Enfoque tecnológico agnóstico
 
-Los conceptos y las técnicas sirven para cualquier stack moderno.
+Los conceptos y las técnicas sirven para cualquier lenguaje y stack moderno. El curso es válido para estas herramientas:
 
-- Las demostraciones se realizarán en `Node` con `VSCode` y `GitHub Copilot`.
-- Válidas para entornos como `Java` y `C#` con `Cursor` o `Claude Code`.
+- **Editores:** `VSCode`, `Cursor` y `Antigravity`.
+- **Arneses:** `Claude Code`, `Codex` y `Copilot`.
 
 ## Propuesta de valor para la empresa
 

@@ -19,11 +19,12 @@ Ya trabajas con IA y revisas los cambios que propone. Ahora vas a diseñar **có
 
 Por ejemplo, al modernizar una aplicación, un agente puede localizar dependencias y otro proponer cambios. Tú defines qué pruebas deben pasar, qué archivos quedan fuera de su alcance y qué fallos requieren intervención humana.
 
-## AI tooling y development stacks
+## Enfoque tecnológico agnóstico
 
-Este curso está pensado para ser impartido y usado con cualquier herramienta de desarrollo con IA integrada. En concreto se ha probado con los IDEs `Antigravity`, `Cursor` y `VSCode` y con los arneses `ClaudeCode`, `Codex` y `Copilot`.
+Los conceptos y las técnicas sirven para cualquier lenguaje y stack moderno. El curso es válido para estas herramientas:
 
-Las demos y prácticas pueden adaptarse y desarrollarse para cualquier stack sobre los siguientes lenguajes : `C#`, `Java`, `JavaScript`, `TypeScript`.
+- **Editores:** `VSCode`, `Cursor` y `Antigravity`.
+- **Arneses:** `Claude Code`, `Codex` y `Copilot`.
 
 ---
 

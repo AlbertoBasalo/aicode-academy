@@ -77,10 +77,10 @@ Desarrolladores y tech leads que quieren adoptar coding agents de forma producti
 
 ## Enfoque tecnológico agnóstico
 
-Los conceptos y las técnicas sirven para cualquier stack moderno.
+Los conceptos y las técnicas sirven para cualquier lenguaje y stack moderno. El curso es válido para estas herramientas:
 
-- Las demostraciones se realizarán en `Node` con `Claude Code` y `GitHub Copilot`.
-- Válidas para entornos como `Java` y `C#` con `Cursor` o `Codex`.
+- **Editores:** `VSCode`, `Cursor` y `Antigravity`.
+- **Arneses:** `Claude Code`, `Codex` y `Copilot`.
 
 ## Propuesta de valor para la empresa
 
