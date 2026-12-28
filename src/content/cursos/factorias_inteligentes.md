@@ -4,7 +4,7 @@ subtitle: "Orquestación de Agentes de Código"
 description: "Cómo montar y operar un flujo de desarrollo controlado con agentes de código, usando especificaciones, testing y quality gates para producir software de forma fiable y auditable."
 slug: "factorias_inteligentes"
 category: "Programación"
-level: "Intermedio"
+level: "Avanzado"
 instructor: "Alberto Basalo"
 tags: ["Agents", "Orchestration", "SDD", "Quality Gates", "SDLC"]
 featured: false
