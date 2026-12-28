@@ -30,5 +30,5 @@ Desarrolladores que quieren construir agentes propios sobre LLMs.
 
 Los conceptos y las técnicas sirven para cualquier lenguaje y stack moderno. El curso es válido para estas herramientas:
 
-- **Editores:** `VSCode`, `Cursor` y `Antigravity`.
-- **Arneses:** `Claude Code`, `Codex` y `Copilot`.
+- **Editores:** `VSCode`, `Antigravity` y `Zed`.
+- **Arneses:** `Claude Code`, `Codex`, `Copilot`, `Grok Build` y `OpenCode`.

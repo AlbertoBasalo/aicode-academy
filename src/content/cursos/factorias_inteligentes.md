@@ -79,8 +79,8 @@ Desarrolladores y tech leads que quieren adoptar coding agents de forma producti
 
 Los conceptos y las técnicas sirven para cualquier lenguaje y stack moderno. El curso es válido para estas herramientas:
 
-- **Editores:** `VSCode`, `Cursor` y `Antigravity`.
-- **Arneses:** `Claude Code`, `Codex` y `Copilot`.
+- **Editores:** `VSCode`, `Antigravity` y `Zed`.
+- **Arneses:** `Claude Code`, `Codex`, `Copilot`, `Grok Build` y `OpenCode`.
 
 ## Propuesta de valor para la empresa
 
