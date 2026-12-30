@@ -26,10 +26,10 @@
 │   └── skills/           # Custom skills used by the project
 ├── .product/             # Product docs and planning artifacts
 │   └── specs/            # Product specifications
-├── public/               # Static assets served directly
+├── public/               # Static assets and Cloudflare Pages `_redirects`
 ├── src/                  # Astro source code
 │   ├── components/       # Reusable UI components
-│   ├── content/          # Blog and content collections
+│   ├── content/          # Community, legal, and home content
 │   ├── layouts/          # Page layouts
 │   ├── pages/            # Route files
 │   └── styles/           # Styling assets
@@ -46,10 +46,10 @@
 
 ## Product
 
-AI code Academy is a public website and blog built with Astro to publish AI and software engineering content.
+AI code Academy is a public marketing and community site built with Astro.
 
-- Multi-page marketing and educational website.
-- Content-driven blog with localized Spanish posts.
+- Multi-page educational website (home, community, legal).
+- Blog and courses live on [albertobasalo.dev](https://albertobasalo.dev); this repo keeps 301s in `public/_redirects` (`/blog/...`, `/cursos/...`).
 - Static-first delivery with SEO-oriented build output.
 
 ## Technology
@@ -73,14 +73,14 @@ AI code Academy is a public website and blog built with Astro to publish AI and 
   - Push to `master` for a Cloudflare Pages preview.
   - Release: Verify the preview of the intended commit. Fetch the remote and confirm local `master` matches it. Run `bun run release` to promote `master` to `production`.
   - Cloudflare Pages builds from source and publishes `dist/`. Do not commit `dist/`.
-  - Keep `public/_redirects`. Verify HTTP 301 redirects in preview and production.
+  - Keep `public/_redirects` (specific paths before any splat; no duplicates). Verify HTTP 301 redirects in preview and production for `/blog/...` and `/cursos/...`.
 
 - **Folder structure**:
 ````text
 src/
 ├── content.config.ts     # Content collections configuration
 ├── components/           # Reusable UI pieces
-├── content/              # Markdown content by locale/category
+├── content/              # Markdown content (community, legal, home)
 ├── layouts/              # Shared page templates
 ├── pages/                # File-based routes
 ├── styles/               # Global and scoped styles
@@ -89,7 +89,7 @@ src/
 
 - **Agent Skills**:
   - `initialize`: Defines base paths, stack context, and AGENTS bootstrap.
-  - `futuristic`: Applies modern, tech-forward design direction for content and UI.
+  - `cosmic`: Applies futuristic sci-fi design direction for content and UI.
 
 ## Principles
 

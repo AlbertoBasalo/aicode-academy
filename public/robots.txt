@@ -2,11 +2,10 @@ User-agent: *
 Allow: /
 
 # Permitir acceso a recursos importantes
-Allow: /blog/
 Allow: /meetups/
 
 # Sitemaps
 Sitemap: https://aicode.academy/sitemap-index.xml
 
 # Crawl-delay para ser respetuoso con el servidor
-Crawl-delay: 1 
+Crawl-delay: 1
