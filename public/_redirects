@@ -1,3 +1,22 @@
+/ https://albertobasalo.dev/formacion/ 301
+/index.html https://albertobasalo.dev/formacion/ 301
+
+/community/opensource/aiddbot/ https://aiddbot.com/ 301
+/community/opensource/aiddbot https://aiddbot.com/ 301
+/community/meetups/v01/ https://albertobasalo.dev/portfolio/ 301
+/community/meetups/v01 https://albertobasalo.dev/portfolio/ 301
+/community/ https://albertobasalo.dev/formacion/ 301
+/community https://albertobasalo.dev/formacion/ 301
+/community/* https://albertobasalo.dev/formacion/ 301
+
+/legal/privacy/ https://albertobasalo.dev/legal/privacy/ 301
+/legal/privacy https://albertobasalo.dev/legal/privacy/ 301
+/legal/terms/ https://albertobasalo.dev/legal/terms/ 301
+/legal/terms https://albertobasalo.dev/legal/terms/ 301
+/legal/cookies/ https://albertobasalo.dev/legal/cookies/ 301
+/legal/cookies https://albertobasalo.dev/legal/cookies/ 301
+/legal/* https://albertobasalo.dev/legal/privacy/ 301
+
 /cursos/ https://albertobasalo.dev/cursos/ 301
 /cursos https://albertobasalo.dev/cursos/ 301
 /cursos/programacion_inteligente/ https://albertobasalo.dev/cursos/programacion_inteligente/ 301
