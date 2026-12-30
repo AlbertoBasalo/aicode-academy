@@ -44,21 +44,6 @@ const legalCollection = defineCollection({
   schema: baseSchema
 });
 
-const cursosCollection = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/cursos" }),
-  schema: baseSchema.extend({
-    category: z.string().optional(),
-    duration: z.string().optional(),
-    level: z.enum(["Básico", "Intermedio", "Avanzado"]).optional(),
-    price: z.string().optional(),
-    instructor: z.string().optional(),
-    tags: z.array(z.string()).optional(),
-    featured: z.boolean().optional(),
-    group: z.enum(["entrada", "especializaciones", "avanzado"]).default("especializaciones"),
-    order: z.number().optional()
-  })
-});
-
 const communityCollection = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/community" }),
   schema: baseSchema.extend({
@@ -77,13 +62,12 @@ const metadataCollection = defineCollection({
 
 /**
  * Content collections
- * - Blog, cursos, community, legal...
+ * - Blog, community, legal...
  * Each collection has a loader from the content folder and a schema for the content
  */
 export const collections = {
   'blog': blogCollection,
   'legal': legalCollection,
-  'cursos': cursosCollection,
   'community': communityCollection,
   'metadata': metadataCollection
 };
