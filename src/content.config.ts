@@ -15,29 +15,7 @@ const baseSchema = z.object({
   slug: z.string().min(1),
 });
 
-/**
- * Blog schema
- * Defines a blog post adding a category and date
- */
-const blogSchema = z.object({
-  title: z.string().min(1),
-  subtitle: z.string().min(1),
-  description: z.string().min(1),
-  slug: z.string().min(1),
-  category: z.string().min(1),
-  date: z.string().min(1)
-});
-
-/**
- * Blog collection
- * Defines a collection of blog posts
- */
-const blogCollection = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/blog/es" }),
-  schema: blogSchema
-});
-
-// Other content collections
+// Content collections (blog lives on albertobasalo.dev; this site only redirects)
 
 const legalCollection = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/legal" }),
@@ -62,11 +40,10 @@ const metadataCollection = defineCollection({
 
 /**
  * Content collections
- * - Blog, community, legal...
+ * - Community, legal...
  * Each collection has a loader from the content folder and a schema for the content
  */
 export const collections = {
-  'blog': blogCollection,
   'legal': legalCollection,
   'community': communityCollection,
   'metadata': metadataCollection
