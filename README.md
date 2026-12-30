@@ -4,6 +4,8 @@ Astro project for [AIcodeAcademy](https://aicode.academy)
 
 [Repository](https://github.com/AlbertoBasalo/aicode-academy)
 
+El blog y los cursos se publican en [albertobasalo.dev](https://albertobasalo.dev). Este sitio mantiene redirecciones 301 en `public/_redirects` desde `/blog/...` y `/cursos/...`.
+
 ## Desarrollo y publicación
 
 - Instala las dependencias con `bun install --frozen-lockfile`.
@@ -17,6 +19,7 @@ Astro project for [AIcodeAcademy](https://aicode.academy)
 ---
 
 **Author** · [X-Twitter](https://x.com/albertobasalo) · [LinkedIn](https://www.linkedin.com/in/albertobasalo/)  
-**Courses in Spanish** · [A.I. Code Academy](https://aicode.academy)
+**Blog** · [albertobasalo.dev/blog](https://albertobasalo.dev/blog/)  
+**Cursos** · [albertobasalo.dev/cursos](https://albertobasalo.dev/cursos/)  
 **Repository** · [GitHub / AIDDbot](https://github.com/AIDDbot/AIDDbot)
 
