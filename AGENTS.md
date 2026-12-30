@@ -15,7 +15,7 @@
 - **Source_folders**: `['/src']`
 - **OS dev**: `Windows`
 - **Terminal**: `PowerShell`
-- **Git remote**: `https://github.com/AlbertoBasalo/aicode.git`
+- **Git remote**: `https://github.com/AlbertoBasalo/aicode-academy.git`
 - **Default branch**: `master`
 
 ### Folder structure
@@ -58,19 +58,22 @@ AI code Academy is a public website and blog built with Astro to publish AI and 
 
 - **Tier**: Frontend (static site generation)
 - **Language**: TypeScript/JavaScript (Node.js runtime for tooling)
-- **Framework**: Astro 5
-- **Testing**: No automated tests configured yet (`npm run test` is placeholder)
+- **Framework**: Astro 7
+- **Testing**: No automated tests configured yet (`bun run test` is a placeholder)
 - **Storage**: File-based content in `src/content`
 - **Security**: Static deployment model, dependency hygiene, and least-privilege publishing workflow
 - **Logging**: Build and runtime logs through Astro CLI and hosting platform logs
 
 - **Development workflow**:
-  - Init: `npm install` (or `bun install`)
-  - Build: `npm run build`
-  - Run: `npm run dev` (local), `npm run preview` (built output)
-  - Test: `npm run test` (currently placeholder)
+  - Init: `bun install --frozen-lockfile`
+  - Build: `bun run build`
+  - Run: `bun run dev` (local), `bun run preview` (built output)
+  - Test: `bun run test` (currently placeholder)
   - Lint: Not configured yet; add lint script before enforcing CI lint gate
-  - Deploy: Build artifact from `dist/` and publish via repository/hosting pipeline
+  - Push to `master` for a Cloudflare Pages preview.
+  - Release: Verify the preview of the intended commit. Fetch the remote and confirm local `master` matches it. Run `bun run release` to promote `master` to `production`.
+  - Cloudflare Pages builds from source and publishes `dist/`. Do not commit `dist/`.
+  - Keep `public/_redirects`. Verify HTTP 301 redirects in preview and production.
 
 - **Folder structure**:
 ````text

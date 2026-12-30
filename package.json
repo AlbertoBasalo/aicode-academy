@@ -13,15 +13,14 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "start": "bun run build &&npm run preview",
+    "start": "bun run build && bun run preview",
     "test": "echo 'No tests :-('",
     "dev": "astro dev",
     "chrome": "start chrome -incognito -auto-open-devtools-for-tabs http://localhost:4321",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "prerelease": "bun run build",
-    "release": "git add . && git commit -m 'Release' && git push origin master"
+    "release": "git push origin master:production"
   },
   "devDependencies": {
     "@astrojs/sitemap": "^3.7.8",
