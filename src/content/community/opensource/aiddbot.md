@@ -47,7 +47,7 @@ cta:
 
 **AIDD** (AI-Driven Development) combina capacidades de IA con prácticas consolidadas de ingeniería de software para aumentar productividad, calidad de código y colaboración a lo largo de todo el ciclo de vida.
 
-> ℹ️ Más info sobre [El flujo de trabajo de AIDDbot](https://aicode.academy/blog/es/aiddbot-workflow/)
+> ℹ️ Más info sobre [El flujo de trabajo de AIDDbot](https://albertobasalo.dev/blog/aiddbot-workflow/)
 
 El agente `AIDDbot` se adhiere a los tres principios del [Manifiesto AIDD](https://aiddbot.com/aidd-manifesto):
 
