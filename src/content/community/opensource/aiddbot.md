@@ -78,4 +78,4 @@ Y por último, sigue las mejores prácticas técnicas de:
   - [GitHub](https://github.com/albertobasalo)
 - **Blog de AIDDbot.com**: [AIDDbot.com](https://aiddbot.com)
 - **El repositorio de AIDDbot**: [GitHub/AIDDbot/AIDDbot](https://github.com/AIDDbot/AIDDbot)
-- **Curso de formación**: [Aprende a usar GitHub Copilot profesionalmente](https://aicode.academy/cursos/vs-code-copilot/)
+- **Curso de formación**: [Aprende a usar GitHub Copilot profesionalmente](https://albertobasalo.dev/cursos/vs-code-copilot/)
