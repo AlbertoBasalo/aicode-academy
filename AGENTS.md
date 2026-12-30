@@ -49,7 +49,7 @@
 AI code Academy is a public marketing and community site built with Astro.
 
 - Multi-page educational website (home, community, legal).
-- Blog and courses live on [albertobasalo.dev](https://albertobasalo.dev); this repo keeps 301s in `public/_redirects` (`/blog/...`, `/cursos/...`).
+- Blog, courses, and remaining training messages live on [albertobasalo.dev](https://albertobasalo.dev); this repo keeps 301s in `public/_redirects` for `/`, `/community/...`, `/legal/...`, `/blog/...`, and `/cursos/...`.
 - Static-first delivery with SEO-oriented build output.
 
 ## Technology
@@ -73,7 +73,7 @@ AI code Academy is a public marketing and community site built with Astro.
   - Push to `master` for a Cloudflare Pages preview.
   - Release: Verify the preview of the intended commit. Fetch the remote and confirm local `master` matches it. Run `bun run release` to promote `master` to `production`.
   - Cloudflare Pages builds from source and publishes `dist/`. Do not commit `dist/`.
-  - Keep `public/_redirects` (specific paths before any splat; no duplicates). Verify HTTP 301 redirects in preview and production for `/blog/...` and `/cursos/...`.
+  - Keep `public/_redirects` (specific paths before any splat; no duplicates). Verify HTTP 301 redirects in preview and production for `/`, `/community/...`, `/legal/...`, `/blog/...`, and `/cursos/...`.
 
 - **Folder structure**:
 ````text
