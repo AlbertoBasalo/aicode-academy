@@ -49,7 +49,7 @@
 AI code Academy is a public marketing and community site built with Astro.
 
 - Multi-page educational website (home, community, legal).
-- Blog, courses, and remaining training messages live on [albertobasalo.dev](https://albertobasalo.dev); this repo keeps 301s in `public/_redirects` for `/`, `/community/...`, `/legal/...`, `/blog/...`, and `/cursos/...`.
+- Blog, courses, and remaining training messages live on [albertobasalo.com](https://albertobasalo.com); this repo keeps 301s in `public/_redirects` for `/`, `/community/...`, `/legal/...`, `/blog/...`, and `/cursos/...`.
 - Static-first delivery with SEO-oriented build output.
 
 ## Technology
