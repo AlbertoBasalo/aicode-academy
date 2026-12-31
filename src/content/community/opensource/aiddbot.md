@@ -47,7 +47,7 @@ cta:
 
 **AIDD** (AI-Driven Development) combina capacidades de IA con prácticas consolidadas de ingeniería de software para aumentar productividad, calidad de código y colaboración a lo largo de todo el ciclo de vida.
 
-> ℹ️ Más info sobre [El flujo de trabajo de AIDDbot](https://albertobasalo.dev/blog/aiddbot-workflow/)
+> ℹ️ Más info sobre [El flujo de trabajo de AIDDbot](https://albertobasalo.com/blog/aiddbot-workflow/)
 
 El agente `AIDDbot` se adhiere a los tres principios del [Manifiesto AIDD](https://aiddbot.com/aidd-manifesto):
 
@@ -71,11 +71,11 @@ Y por último, sigue las mejores prácticas técnicas de:
 
 ---
 
-- **Autor**: [Alberto Basalo](https://albertobasalo.dev)
+- **Autor**: [Alberto Basalo](https://albertobasalo.com)
 - **Redes sociales**:
   - [X/Twitter](https://x.com/albertobasalo)
   - [LinkedIn](https://www.linkedin.com/in/albertobasalo/)
   - [GitHub](https://github.com/albertobasalo)
 - **Blog de AIDDbot.com**: [AIDDbot.com](https://aiddbot.com)
 - **El repositorio de AIDDbot**: [GitHub/AIDDbot/AIDDbot](https://github.com/AIDDbot/AIDDbot)
-- **Curso de formación**: [Aprende a usar GitHub Copilot profesionalmente](https://albertobasalo.dev/cursos/vs-code-copilot/)
+- **Curso de formación**: [Aprende a usar GitHub Copilot profesionalmente](https://albertobasalo.com/cursos/vs-code-copilot/)
