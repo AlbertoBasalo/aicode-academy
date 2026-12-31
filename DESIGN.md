@@ -1,7 +1,7 @@
 ---
 version: alpha
 name: Alberto Basalo 2027
-description: Identidad Atlántico Eléctrico para albertobasalo.dev, aicode.academy, aiddbot.com, Marp y redes. Fuente única en AlbertoBasalo/albertobasalo.
+description: Identidad Atlántico Eléctrico para albertobasalo.com, aicode.academy, aiddbot.com, Marp y redes. Fuente única en AlbertoBasalo/albertobasalo.
 colors:
   primary: "#2563EB"
   on-primary: "#FFFFFF"
@@ -191,7 +191,7 @@ Guía para agentes. Los tokens YAML son los valores normativos. La prosa indica 
 
 ## Overview
 
-Este repositorio es la fuente única de verdad de la identidad visual 2027. Los sitios `albertobasalo.dev`, `aicode.academy` y `aiddbot.com`, las slides de Marp y los gráficos de redes copian o importan desde aquí. Los cambios de marca se hacen solo en este repo.
+Este repositorio es la fuente única de verdad de la identidad visual 2027. Los sitios `albertobasalo.com`, `aicode.academy` y `aiddbot.com`, las slides de Marp y los gráficos de redes copian o importan desde aquí. Los cambios de marca se hacen solo en este repo.
 
 La interfaz es sobria: menos es más. Profesional, técnica y legible. Un solo símbolo `A_`, tres familias tipográficas y la paleta Atlántico Eléctrico. El azul marca la acción. El verde marca el resalte. El ámbar avisa. El rojo queda para errores.
 

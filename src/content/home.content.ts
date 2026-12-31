@@ -46,7 +46,7 @@ export const HOME: Home = {
     ],
     cta: {
       text: "Ver cursos de IA para desarrolladores",
-      link: "https://albertobasalo.dev/cursos/",
+      link: "https://albertobasalo.com/cursos/",
     },
   },
   aidd: {
@@ -98,7 +98,7 @@ export const HOME: Home = {
     cards: [],
     cta: {
       text: "No es por presumir pero... mira mi portfolio de clientes",
-      link: "https://albertobasalo.dev/portfolio/",
+      link: "https://albertobasalo.com/portfolio/",
     },
   },
 };

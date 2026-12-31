@@ -15,7 +15,7 @@ const baseSchema = z.object({
   slug: z.string().min(1),
 });
 
-// Content collections (blog lives on albertobasalo.dev; this site only redirects)
+// Content collections (blog lives on albertobasalo.com; this site only redirects)
 
 const legalCollection = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/legal" }),
